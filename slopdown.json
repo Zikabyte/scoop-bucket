@@ -1,0 +1,22 @@
+{
+    "version": "0.1.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Zikabyte/slopdown/releases/download/v0.1.1/slopdown_0.1.1_windows_amd64.zip",
+            "bin": [
+                "slopdown.exe"
+            ],
+            "hash": "fcb5d9ddaea7f270d5ee768f91718e9d193b503b5737ba6eda17c2ab31b2533e"
+        },
+        "arm64": {
+            "url": "https://github.com/Zikabyte/slopdown/releases/download/v0.1.1/slopdown_0.1.1_windows_arm64.zip",
+            "bin": [
+                "slopdown.exe"
+            ],
+            "hash": "0ca76dd575cc0b234f6cf00cd1e02b507a7c070d9fcb83dddfe89f873d836aad"
+        }
+    },
+    "homepage": "https://github.com/Zikabyte/slopdown",
+    "license": "MIT",
+    "description": "Your year with AI coding agents, as a terminal slideshow and a share card"
+}
